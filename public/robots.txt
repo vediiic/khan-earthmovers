@@ -1,0 +1,5 @@
+# Update the sitemap URL if your production domain changes.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.khansearthmovers.com/sitemap.xml

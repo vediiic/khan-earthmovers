@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@font-face {
+  font-family: "Gondens";
+  src: url("/fonts/Gondens-Demo.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 110px;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background:#09090b;
+}
+
+.heading{
+    font-family:'Bebas Neue',sans-serif;
+    letter-spacing:2px;
+}
+
+.gondens {
+  font-family: "Gondens", sans-serif;
+}

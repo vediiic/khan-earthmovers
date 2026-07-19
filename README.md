@@ -39,37 +39,37 @@ A modern, responsive website for **Khan Earthmovers**, built with **React** and 
 
 ### Home (Desktop)
 
-![Home Desktop](public/images/screenshots/home-desktop.png)
+![Home Desktop](/screenshots/home-desktop.png)
 
 ---
 
 ### Home (Mobile)
 
-![Home Mobile](public/images/screenshots/home-mobile.png)
+![Home Mobile](/screenshots/home-mobile.png)
 
 ---
 
 ### Equipment
 
-![Equipment](public/images/screenshots/equipment.png)
+![Equipment](/screenshots/equipment.png)
 
 ---
 
 ### Gallery
 
-![Gallery](public/images/screenshots/gallery.png)
+![Gallery](/screenshots/gallery.png)
 
 ---
 
 ### Contact
 
-![Contact](public/images/screenshots/contact.png)
+![Contact](/screenshots/contact.png)
 
 ---
 
 ### Lighthouse
 
-![Lighthouse](public/images/screenshots/lighthouse.png)
+![Lighthouse](/screenshots/lighthouse.png)
 
 ---
 

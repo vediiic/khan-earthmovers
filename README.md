@@ -1,16 +1,135 @@
-# React + Vite
+# 🚜 Khan Earthmovers Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive website for **Khan Earthmovers**, built with **React** and **Vite**. The website showcases earthmoving equipment rental services with a strong focus on responsive design, performance, accessibility, and SEO.
 
-Currently, two official plugins are available:
+## 🌐 Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**https://khan-earthmovers-zeta.vercel.app/**
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- 📱 Fully responsive design
+- 🚜 Equipment showcase
+- 🛠️ Services section
+- 🖼️ Gallery
+- ⭐ Customer testimonials
+- ❓ FAQ
+- 📞 Click-to-call
+- 💬 WhatsApp integration
+- 📍 Google Maps integration
+- ⚡ Fast loading
+- ♿ Accessibility optimized
+- 🔍 SEO optimized
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🛠️ Tech Stack
+
+- React
+- Vite
+- Framer Motion
+- React Icons
+- CSS3
+
+---
+
+## 📷 Screenshots
+
+### Home (Desktop)
+
+![Home Desktop](public/images/screenshots/home-desktop.png)
+
+---
+
+### Home (Mobile)
+
+![Home Mobile](public/images/screenshots/home-mobile.png)
+
+---
+
+### Equipment
+
+![Equipment](public/images/screenshots/equipment.png)
+
+---
+
+### Gallery
+
+![Gallery](public/images/screenshots/gallery.png)
+
+---
+
+### Contact
+
+![Contact](public/images/screenshots/contact.png)
+
+---
+
+### Lighthouse
+
+![Lighthouse](public/images/screenshots/lighthouse.png)
+
+---
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/vediiic/khan-earthmovers.git
+```
+
+Go into the project:
+
+```bash
+cd khan-earthmovers
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+---
+
+## 📊 Lighthouse Scores
+
+| Category | Score |
+|-----------|-------|
+| Performance | 94 |
+| Accessibility | 100 |
+| Best Practices | 96 |
+| SEO | 100 |
+
+---
+
+## 👨‍💻 Developer
+
+**Vedic S B**
+
+GitHub: https://github.com/vediiic
+
+---
+
+⭐ If you like this project, consider giving it a star.
